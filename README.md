@@ -52,7 +52,7 @@ I take AI features from prototype to something people can actually rely on: fast
 
 ## 📊 GitHub Stats
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=HaseebUllah110044&show_icons=true&count_private=true&hide_border=true&theme=github_dark" alt="Haseeb's GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=HaseebUllah110044&commits_year=2026&show_icons=true&count_private=true&hide_border=true&theme=github_dark" alt="Haseeb's GitHub stats" />
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HaseebUllah110044&layout=compact&hide_border=true&theme=github_dark" alt="Haseeb's top languages" />
 
 <img src="https://github-readme-activity-graph.vercel.app/graph?username=HaseebUllah110044&theme=github-compact&hide_border=true" alt="Haseeb's GitHub contribution graph" />
